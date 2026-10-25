@@ -1,4 +1,4 @@
-// Lordumelkor Game's Archive - Recomp Games Database (36 Ready-to-Go Recomp Games - All Archive.org Direct Links)
+// Lordumelkor Game's Archive - Recomp Games Database (60 Ready-to-Go Recomp Games - All Archive.org Direct Links)
 window.RECOMP_GAMES = [
   {
     "id": "king-kong-recomp",
@@ -7,7 +7,12 @@ window.RECOMP_GAMES = [
     "genre": "Action / FPS",
     "year": 2005,
     "size": "4.8 GB",
-    "features": ["8K Desteği", "60-240 FPS", "Xbox 360 Başarımları", "Klavye & Mouse"],
+    "features": [
+      "8K Desteği",
+      "60-240 FPS",
+      "Xbox 360 Başarımları",
+      "Klavye & Mouse"
+    ],
     "description": "Xbox 360 sürümünden PC'ye native port. Xenia donma sorunu çözülmüştür.",
     "archiveUrl": "https://archive.org/details/king-kong.-7z",
     "downloadUrl": "https://archive.org/download/king-kong.-7z/",
@@ -20,7 +25,11 @@ window.RECOMP_GAMES = [
     "genre": "Platformer / Action",
     "year": 2008,
     "size": "9.2 GB",
-    "features": ["60+ FPS Kilitsiz", "Ultra Widescreen", "Tüm DLC'ler Dahil"],
+    "features": [
+      "60+ FPS Kilitsiz",
+      "Ultra Widescreen",
+      "Tüm DLC'ler Dahil"
+    ],
     "description": "Önceden yüklenmiş tüm DLC ve güncellemeleriyle hazır PC portu.",
     "archiveUrl": "https://archive.org/details/sonic-unleashed_202607",
     "downloadUrl": "https://archive.org/download/sonic-unleashed_202607/",
@@ -33,7 +42,11 @@ window.RECOMP_GAMES = [
     "genre": "Sports / Extreme",
     "year": 2010,
     "size": "6.1 GB",
-    "features": ["Yüksek FPS", "Hızlı Yükleme", "Gamepad Hazır"],
+    "features": [
+      "Yüksek FPS",
+      "Hızlı Yükleme",
+      "Gamepad Hazır"
+    ],
     "description": "XenonRecomp altyapısıyla PC için derlenmiş ve çalışmaya hazır Skate 3 paketi.",
     "archiveUrl": "https://archive.org/details/skate-3-recomp.-7z",
     "downloadUrl": "https://archive.org/download/skate-3-recomp.-7z/",
@@ -46,7 +59,11 @@ window.RECOMP_GAMES = [
     "genre": "FPS / Stealth",
     "year": 1997,
     "size": "1.1 GB",
-    "features": ["60 FPS", "HD Dokular", "Modern FPS Kontrolleri"],
+    "features": [
+      "60 FPS",
+      "HD Dokular",
+      "Modern FPS Kontrolleri"
+    ],
     "description": "GoldenEye 007 sızdırılan XBLA Remaster sürümünün PC için bağımsız çalışan portu.",
     "archiveUrl": "https://archive.org/details/golden-eye-recomp-win_202607",
     "downloadUrl": "https://archive.org/download/golden-eye-recomp-win_202607/",
@@ -59,7 +76,11 @@ window.RECOMP_GAMES = [
     "genre": "Racing",
     "year": 2007,
     "size": "5.5 GB",
-    "features": ["60 FPS", "Hava Durumu Efektleri", "Widescreen"],
+    "features": [
+      "60 FPS",
+      "Hava Durumu Efektleri",
+      "Widescreen"
+    ],
     "description": "Efsane yarış oyunu PGR 4'ün PC için derlenmiş hazır paketi.",
     "archiveUrl": "https://archive.org/details/pgr-4-recomp-v-1.2.7z",
     "downloadUrl": "https://archive.org/download/pgr-4-recomp-v-1.2.7z/",
@@ -72,7 +93,12 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 1998,
     "size": "65 MB",
-    "features": ["60+ FPS", "Ultra Widescreen", "Serbest Kamera", "Randomizer"],
+    "features": [
+      "60+ FPS",
+      "Ultra Widescreen",
+      "Serbest Kamera",
+      "Randomizer"
+    ],
     "description": "Ship of Harkinian PC portunun tüm varlıkları hazır paketi.",
     "archiveUrl": "https://archive.org/details/ship-of-harkinian_202405",
     "downloadUrl": "https://archive.org/download/ship-of-harkinian_202405/",
@@ -85,7 +111,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 2000,
     "size": "85 MB",
-    "features": ["60+ FPS", "Widescreen", "QoL İyileştirmeleri"],
+    "features": [
+      "60+ FPS",
+      "Widescreen",
+      "QoL İyileştirmeleri"
+    ],
     "description": "Majora's Mask için ultra akıcı, çift analog ve fare destekli hazır port paketi.",
     "archiveUrl": "https://archive.org/details/ship-of-harkinian",
     "downloadUrl": "https://archive.org/download/ship-of-harkinian/",
@@ -98,7 +128,11 @@ window.RECOMP_GAMES = [
     "genre": "Platformer",
     "year": 1998,
     "size": "45 MB",
-    "features": ["60 FPS", "Widescreen 16:9 / 21:9", "Kamera Kontrolü"],
+    "features": [
+      "60 FPS",
+      "Widescreen 16:9 / 21:9",
+      "Kamera Kontrolü"
+    ],
     "description": "N64Recomp motoruyla yeniden derlenmiş emülatörsüz native PC sürümü.",
     "archiveUrl": "https://archive.org/details/banjo-recomp-1.0.0",
     "downloadUrl": "https://archive.org/download/banjo-recomp-1.0.0/",
@@ -111,7 +145,11 @@ window.RECOMP_GAMES = [
     "genre": "Racing",
     "year": 1997,
     "size": "38 MB",
-    "features": ["60 FPS", "Native Çözünürlük", "Modern Gamepad"],
+    "features": [
+      "60 FPS",
+      "Native Çözünürlük",
+      "Modern Gamepad"
+    ],
     "description": "Rare'in klasik yarış oyununun PC native derlemesi.",
     "archiveUrl": "https://archive.org/details/dkr-r-1.0.0-windows-x-64.7z",
     "downloadUrl": "https://archive.org/download/dkr-r-1.0.0-windows-x-64.7z/",
@@ -124,7 +162,11 @@ window.RECOMP_GAMES = [
     "genre": "FPS / Action",
     "year": 2000,
     "size": "650 MB",
-    "features": ["Klavye + Fare", "Xbox 360 HD Kaplamalar", "120+ FPS"],
+    "features": [
+      "Klavye + Fare",
+      "Xbox 360 HD Kaplamalar",
+      "120+ FPS"
+    ],
     "description": "Modern FPS kontrolleri ve HD doku paketi entegre edilmiş sürüm.",
     "archiveUrl": "https://archive.org/details/perfect-dark-windows",
     "downloadUrl": "https://archive.org/download/perfect-dark-windows/",
@@ -137,7 +179,11 @@ window.RECOMP_GAMES = [
     "genre": "3D Platformer",
     "year": 1996,
     "size": "40 MB",
-    "features": ["60 FPS Akıcı", "Widescreen 16:9", "HD Mario Modeli"],
+    "features": [
+      "60 FPS Akıcı",
+      "Widescreen 16:9",
+      "HD Mario Modeli"
+    ],
     "description": "Tüm modern geliştirmelerle derlenmiş hazır Mario 64 PC portu.",
     "archiveUrl": "https://archive.org/details/mario-64-pc-port.-7z_202005",
     "downloadUrl": "https://archive.org/download/mario-64-pc-port.-7z_202005/",
@@ -150,7 +196,11 @@ window.RECOMP_GAMES = [
     "genre": "Rail Shooter",
     "year": 1997,
     "size": "32 MB",
-    "features": ["60 FPS", "Native Widescreen", "Analog Kontroller"],
+    "features": [
+      "60 FPS",
+      "Native Widescreen",
+      "Analog Kontroller"
+    ],
     "description": "N64Recomp tabanlı 60 FPS akıcılıkta hazır Star Fox 64 paketi.",
     "archiveUrl": "https://archive.org/details/starfox-64-recompilied",
     "downloadUrl": "https://archive.org/download/starfox-64-recompilied/",
@@ -163,7 +213,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Platformer",
     "year": 2001,
     "size": "95 MB",
-    "features": ["60 FPS", "Sansürsüz", "Geniş Ekran"],
+    "features": [
+      "60 FPS",
+      "Sansürsüz",
+      "Geniş Ekran"
+    ],
     "description": "N64 komedi ve aksiyon klasiğinin native PC paketi.",
     "archiveUrl": "https://archive.org/details/conkers-bad-fur-day-recompe-windows",
     "downloadUrl": "https://archive.org/download/conkers-bad-fur-day-recompe-windows/",
@@ -176,7 +230,11 @@ window.RECOMP_GAMES = [
     "genre": "RPG / Adventure",
     "year": 2000,
     "size": "50 MB",
-    "features": ["Widescreen", "HD Textures", "Hızlı Savaş"],
+    "features": [
+      "Widescreen",
+      "HD Textures",
+      "Hızlı Savaş"
+    ],
     "description": "Paper Mario için geliştirilen native PC recompilasyon paketi.",
     "archiveUrl": "https://archive.org/details/paperboat-paper-mario-recomp",
     "downloadUrl": "https://archive.org/download/paperboat-paper-mario-recomp/",
@@ -189,7 +247,11 @@ window.RECOMP_GAMES = [
     "genre": "Simulation / Photography",
     "year": 1999,
     "size": "120 MB",
-    "features": ["VR Desteği", "Fare Kontrolü", "Geniş Ekran"],
+    "features": [
+      "VR Desteği",
+      "Fare Kontrolü",
+      "Geniş Ekran"
+    ],
     "description": "Pokemon Snap'in PC ve VR için uyarlanmış hazır portu.",
     "archiveUrl": "https://archive.org/details/snap-64-recomp-vr-1.0.2-win-64",
     "downloadUrl": "https://archive.org/download/snap-64-recomp-vr-1.0.2-win-64/",
@@ -202,7 +264,11 @@ window.RECOMP_GAMES = [
     "genre": "Racing / Sports",
     "year": 1999,
     "size": "35 MB",
-    "features": ["60 FPS", "Widescreen", "Yüksek Çözünürlük"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Yüksek Çözünürlük"
+    ],
     "description": "Snowboard Kids 2'nin PC için statik olarak yeniden derlenmiş sürümü.",
     "archiveUrl": "https://archive.org/details/snowboard-kids-2-windows.-7z",
     "downloadUrl": "https://archive.org/download/snowboard-kids-2-windows.-7z/",
@@ -215,7 +281,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / TPS",
     "year": 1999,
     "size": "78 MB",
-    "features": ["Overclock FPS", "Klavye-Mouse", "Widescreen"],
+    "features": [
+      "Overclock FPS",
+      "Klavye-Mouse",
+      "Widescreen"
+    ],
     "description": "Zero Hour'un PC için akıcı kontrollerle optimize edilmiş sürümü.",
     "archiveUrl": "https://archive.org/details/duke-nukem-zero-hour-recompile",
     "downloadUrl": "https://archive.org/download/duke-nukem-zero-hour-recompile/",
@@ -228,7 +298,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 2001,
     "size": "110 MB",
-    "features": ["60 FPS", "Sabit Kamera İyileştirmeleri", "Gamepad"],
+    "features": [
+      "60 FPS",
+      "Sabit Kamera İyileştirmeleri",
+      "Gamepad"
+    ],
     "description": "Star Fox Adventures'a dönüşmeden önceki Dinosaur Planet'in PC portu.",
     "archiveUrl": "https://archive.org/details/github.com-Francessco121-dino-recomp_-_2025-07-06_05-52-46",
     "downloadUrl": "https://archive.org/download/github.com-Francessco121-dino-recomp_-_2025-07-06_05-52-46/",
@@ -241,7 +315,11 @@ window.RECOMP_GAMES = [
     "genre": "Metroidvania",
     "year": 1997,
     "size": "420 MB",
-    "features": ["Sıfır Gecikme", "Yüksek Çözünürlük", "Hızlı Yükleme"],
+    "features": [
+      "Sıfır Gecikme",
+      "Yüksek Çözünürlük",
+      "Hızlı Yükleme"
+    ],
     "description": "PS1 başyapıtının PC için native C++ motoruyla derlenmiş paketi.",
     "archiveUrl": "https://archive.org/details/symphony-recomp-v0.2b",
     "downloadUrl": "https://archive.org/download/symphony-recomp-v0.2b/",
@@ -254,7 +332,11 @@ window.RECOMP_GAMES = [
     "genre": "Survival Horror",
     "year": 1999,
     "size": "510 MB",
-    "features": ["PGXP Titreme Giderme", "Widescreen 16:9", "Modern Kontroller"],
+    "features": [
+      "PGXP Titreme Giderme",
+      "Widescreen 16:9",
+      "Modern Kontroller"
+    ],
     "description": "Silent Hill 1'in titremeyen grafik motoru ve PC optimizasyonlarıyla hazır paketi.",
     "archiveUrl": "https://archive.org/details/silent-hill-recomp-alpha-8.-7z",
     "downloadUrl": "https://archive.org/download/silent-hill-recomp-alpha-8.-7z/",
@@ -267,7 +349,11 @@ window.RECOMP_GAMES = [
     "genre": "JRPG",
     "year": 1999,
     "size": "890 MB",
-    "features": ["Geniş Ekran", "Hızlı Savaşlar", "CD Kalitesinde Ses"],
+    "features": [
+      "Geniş Ekran",
+      "Hızlı Savaşlar",
+      "CD Kalitesinde Ses"
+    ],
     "description": "Enix RPG klasiğinin PC platformu için derlenmiş hazır paketi.",
     "archiveUrl": "https://archive.org/details/valkyrie-profile-recomp",
     "downloadUrl": "https://archive.org/download/valkyrie-profile-recomp/",
@@ -280,7 +366,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 1999,
     "size": "65 MB",
-    "features": ["60 FPS", "Geniş Ekran", "Kamera Düzeltmeleri"],
+    "features": [
+      "60 FPS",
+      "Geniş Ekran",
+      "Kamera Düzeltmeleri"
+    ],
     "description": "N64 Castlevania Legacy of Darkness oyununun native PC derlemesi.",
     "archiveUrl": "https://archive.org/details/legacy-of-darkness-recomp",
     "downloadUrl": "https://archive.org/download/legacy-of-darkness-recomp/",
@@ -293,7 +383,11 @@ window.RECOMP_GAMES = [
     "genre": "Fighting",
     "year": 2001,
     "size": "180 MB",
-    "features": ["60 FPS", "Widescreen", "Kol Desteği"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Kol Desteği"
+    ],
     "description": "PS1 klasiği Simpsons Wrestling'in native PC port paketi.",
     "archiveUrl": "https://archive.org/details/simpsons-wrestling-pc-port",
     "downloadUrl": "https://archive.org/download/simpsons-wrestling-pc-port/",
@@ -306,7 +400,11 @@ window.RECOMP_GAMES = [
     "genre": "FPS",
     "year": 2001,
     "size": "1.8 GB",
-    "features": ["Yüksek FPS", "Klavye-Fare", "Ultra Geniş Ekran"],
+    "features": [
+      "Yüksek FPS",
+      "Klavye-Fare",
+      "Ultra Geniş Ekran"
+    ],
     "description": "Halo'nun orijinal Xbox derlemesinden doğrudan PC için paketlenmiş sürümü.",
     "archiveUrl": "https://archive.org/details/halo.-7z",
     "downloadUrl": "https://archive.org/download/halo.-7z/",
@@ -319,7 +417,11 @@ window.RECOMP_GAMES = [
     "genre": "Strategy / Puzzle",
     "year": 2001,
     "size": "450 MB",
-    "features": ["Fare ile Nişan Alma", "60 FPS", "Geniş Ekran"],
+    "features": [
+      "Fare ile Nişan Alma",
+      "60 FPS",
+      "Geniş Ekran"
+    ],
     "description": "Pikmin 1'in PC için yeniden derlenmiş ve fare ile oynanabilir sürümü.",
     "archiveUrl": "https://archive.org/details/pikmin-recomp",
     "downloadUrl": "https://archive.org/download/pikmin-recomp/",
@@ -332,7 +434,11 @@ window.RECOMP_GAMES = [
     "genre": "FPS",
     "year": 2002,
     "size": "1.3 GB",
-    "features": ["Fare ile Nişan Alma", "120+ FPS", "4K Çözünürlük"],
+    "features": [
+      "Fare ile Nişan Alma",
+      "120+ FPS",
+      "4K Çözünürlük"
+    ],
     "description": "4K TimeSplitters 2 motorunun bağımsız çalışan PC sürümü.",
     "archiveUrl": "https://archive.org/details/timesplitters-2-recomp",
     "downloadUrl": "https://archive.org/download/timesplitters-2-recomp/",
@@ -345,7 +451,11 @@ window.RECOMP_GAMES = [
     "genre": "3D Platformer",
     "year": 2001,
     "size": "1.2 GB",
-    "features": ["60 / 120 FPS", "Ultra Widescreen", "Özel Doku Paketleri"],
+    "features": [
+      "60 / 120 FPS",
+      "Ultra Widescreen",
+      "Özel Doku Paketleri"
+    ],
     "description": "Naughty Dog'un GOAL dilinin tersine mühendislikle PC için derlenmiş hazır paketi.",
     "archiveUrl": "https://archive.org/details/opengoal-windows-v0.1.20",
     "downloadUrl": "https://archive.org/download/opengoal-windows-v0.1.20/",
@@ -358,7 +468,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Open World",
     "year": 2003,
     "size": "2.4 GB",
-    "features": ["Yüksek Kare Hızı", "Gelişmiş Aydınlatma", "Widescreen"],
+    "features": [
+      "Yüksek Kare Hızı",
+      "Gelişmiş Aydınlatma",
+      "Widescreen"
+    ],
     "description": "Jak II'nin OpenGOAL motoruyla hazırlanan muazzam PC native hazır repacki.",
     "archiveUrl": "https://archive.org/details/jak-ii-repack",
     "downloadUrl": "https://archive.org/download/jak-ii-repack/",
@@ -371,7 +485,11 @@ window.RECOMP_GAMES = [
     "genre": "Metroidvania",
     "year": 1994,
     "size": "25 MB",
-    "features": ["Geniş Ekran", "MSU-1 CD Müzikler", "0 Gecikme"],
+    "features": [
+      "Geniş Ekran",
+      "MSU-1 CD Müzikler",
+      "0 Gecikme"
+    ],
     "description": "SNES klasiğinin PC için native C++ motoruyla derlenmiş paketi.",
     "archiveUrl": "https://archive.org/details/super-metroid-recomp-linux-windows",
     "downloadUrl": "https://archive.org/download/super-metroid-recomp-linux-windows/",
@@ -384,7 +502,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 2023,
     "size": "150 MB",
-    "features": ["Geniş Ekran 16:9 / 21:9", "60 / 120 FPS", "Yüksek Çözünürlüklü Dokular"],
+    "features": [
+      "Geniş Ekran 16:9 / 21:9",
+      "60 / 120 FPS",
+      "Yüksek Çözünürlüklü Dokular"
+    ],
     "description": "Link's Awakening DX'in tam ekran, HD ve 120 FPS destekli efsanevi native PC sürümü.",
     "archiveUrl": "https://archive.org/details/ladxhd.-7z",
     "downloadUrl": "https://archive.org/download/ladxhd.-7z/",
@@ -397,7 +519,11 @@ window.RECOMP_GAMES = [
     "genre": "Action / Platformer",
     "year": 1993,
     "size": "20 MB",
-    "features": ["Geniş Ekran", "60 FPS", "0 Gecikme"],
+    "features": [
+      "Geniş Ekran",
+      "60 FPS",
+      "0 Gecikme"
+    ],
     "description": "Mega Man X'in SNES donanımından bağımsız, PC için yeniden derlenmiş sürümü.",
     "archiveUrl": "https://archive.org/details/mega-man-xsnesrecomp-windows-1.1.3",
     "downloadUrl": "https://archive.org/download/mega-man-xsnesrecomp-windows-1.1.3/",
@@ -410,7 +536,11 @@ window.RECOMP_GAMES = [
     "genre": "RPG",
     "year": 1996,
     "size": "15 MB",
-    "features": ["Geniş Ekran", "60 FPS Akıcı Hareket", "Renklendirme Modu"],
+    "features": [
+      "Geniş Ekran",
+      "60 FPS Akıcı Hareket",
+      "Renklendirme Modu"
+    ],
     "description": "Pokemon 1. Nesil için hazırlanmış C tabanlı native PC portu.",
     "archiveUrl": "https://archive.org/details/pokemon-gen-1-recomp_full",
     "downloadUrl": "https://archive.org/download/pokemon-gen-1-recomp_full/",
@@ -423,7 +553,11 @@ window.RECOMP_GAMES = [
     "genre": "FPS / RPG",
     "year": 1996,
     "size": "320 MB",
-    "features": ["Modern Motor", "Gelişmiş Aydınlatma", "Widescreen"],
+    "features": [
+      "Modern Motor",
+      "Gelişmiş Aydınlatma",
+      "Widescreen"
+    ],
     "description": "Doom motoru klasiği Strife'ın modern sistemlere uyarlanmış paketi.",
     "archiveUrl": "https://archive.org/details/strife-pollutants.-7z",
     "downloadUrl": "https://archive.org/download/strife-pollutants.-7z/",
@@ -436,7 +570,11 @@ window.RECOMP_GAMES = [
     "genre": "Survival Horror",
     "year": 2018,
     "size": "2.1 GB",
-    "features": ["Gelişmiş Grafikler", "3D Ses", "Modern Kontroller"],
+    "features": [
+      "Gelişmiş Grafikler",
+      "3D Ses",
+      "Modern Kontroller"
+    ],
     "description": "Doom 2 motoru üzerine inşa edilen olağanüstü bağımsız hayatta kalma korku oyunu.",
     "archiveUrl": "https://archive.org/details/total-chaos-d.-c.",
     "downloadUrl": "https://archive.org/download/total-chaos-d.-c./",
@@ -449,7 +587,12 @@ window.RECOMP_GAMES = [
     "genre": "Platformer",
     "year": 1993,
     "size": "280 MB",
-    "features": ["60 FPS", "Native 16:9", "Tails Oynanabilir", "Japonca/ABD Müzik Seçimi"],
+    "features": [
+      "60 FPS",
+      "Native 16:9",
+      "Tails Oynanabilir",
+      "Japonca/ABD Müzik Seçimi"
+    ],
     "description": "Christian Whitehead'in RSDK motoruyla PC için hazırlanmış hazır Sonic CD paketi.",
     "archiveUrl": "https://archive.org/details/sonic-the-hedgehog-cd-2011",
     "downloadUrl": "https://archive.org/download/sonic-the-hedgehog-cd-2011/",
@@ -462,7 +605,11 @@ window.RECOMP_GAMES = [
     "genre": "Platformer",
     "year": 1991,
     "size": "150 MB",
-    "features": ["Widescreen", "Drop Dash", "Knuckles & Tails Desteği"],
+    "features": [
+      "Widescreen",
+      "Drop Dash",
+      "Knuckles & Tails Desteği"
+    ],
     "description": "Retro Engine Sonic 1 ve 2 verilerinin PC için derlenmiş hazır paketi.",
     "archiveUrl": "https://archive.org/details/retroenginedatarsdkfiles_202508",
     "downloadUrl": "https://archive.org/download/retroenginedatarsdkfiles_202508/",
@@ -475,7 +622,12 @@ window.RECOMP_GAMES = [
     "genre": "Platformer / Action",
     "year": 2006,
     "size": "8.7 GB",
-    "features": ["60+ FPS", "Tüm DLC Dahil", "Widescreen", "Gamepad Hazır"],
+    "features": [
+      "60+ FPS",
+      "Tüm DLC Dahil",
+      "Widescreen",
+      "Gamepad Hazır"
+    ],
     "description": "Sonic '06'nın MarathonRecomp altyapısıyla Xbox 360'tan PC'ye native port. Tüm DLC içerikler dahil.",
     "archiveUrl": "https://archive.org/details/Sonic-the-Hedgehog-2006_MarathonRecomp-2026-10-02",
     "downloadUrl": "https://archive.org/download/Sonic-the-Hedgehog-2006_MarathonRecomp-2026-10-02/",
@@ -488,7 +640,12 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 2002,
     "size": "1.4 GB",
-    "features": ["60 FPS", "Native Widescreen", "Mouse & Keyboard", "Steam Deck"],
+    "features": [
+      "60 FPS",
+      "Native Widescreen",
+      "Mouse & Keyboard",
+      "Steam Deck"
+    ],
     "description": "Rare'in GameCube başyapıtı Star Fox Adventures'ın Foxhollow projesiyle hazırlanan Linux ve Windows native PC portu.",
     "archiveUrl": "https://archive.org/details/foxhollow-windows",
     "downloadUrl": "https://archive.org/download/foxhollow-windows/",
@@ -501,7 +658,11 @@ window.RECOMP_GAMES = [
     "genre": "Simulation / Life",
     "year": 2001,
     "size": "380 MB",
-    "features": ["Native PC", "Widescreen", "Hızlı Yükleme"],
+    "features": [
+      "Native PC",
+      "Widescreen",
+      "Hızlı Yükleme"
+    ],
     "description": "Animal Crossing GameCube sürümünün tersine mühendislikle hazırlanmış PC native decompilation portu.",
     "archiveUrl": "https://archive.org/details/animal-crossing-decompilation",
     "downloadUrl": "https://archive.org/download/animal-crossing-decompilation/",
@@ -514,7 +675,12 @@ window.RECOMP_GAMES = [
     "genre": "FPS / Adventure",
     "year": 2002,
     "size": "1.8 GB",
-    "features": ["Mouse & Keyboard Desteği", "60 FPS", "Widescreen", "Linux Uyumlu"],
+    "features": [
+      "Mouse & Keyboard Desteği",
+      "60 FPS",
+      "Widescreen",
+      "Linux Uyumlu"
+    ],
     "description": "GameCube klasiği Metroid Prime'ın native PC port paketi. Fare ile tam FPS kontrolleri destekleniyor.",
     "archiveUrl": "https://archive.org/details/metroid-prime-pc-port",
     "downloadUrl": "https://archive.org/download/metroid-prime-pc-port/",
@@ -527,7 +693,12 @@ window.RECOMP_GAMES = [
     "genre": "Survival Horror",
     "year": 1999,
     "size": "520 MB",
-    "features": ["PGXP Titreme Giderme", "Widescreen 16:9", "Modern Kontroller", "60 FPS"],
+    "features": [
+      "PGXP Titreme Giderme",
+      "Widescreen 16:9",
+      "Modern Kontroller",
+      "60 FPS"
+    ],
     "description": "Capcom'un Dino Crisis PS1 korku klasiğinin native C++ motoruyla yeniden derlenmiş hazır PC paketi.",
     "archiveUrl": "https://archive.org/details/dino-crisis-recompiled-v-0.1.1-pc-port",
     "downloadUrl": "https://archive.org/download/dino-crisis-recompiled-v-0.1.1-pc-port/",
@@ -540,7 +711,12 @@ window.RECOMP_GAMES = [
     "genre": "Action / Adventure",
     "year": 1998,
     "size": "350 MB",
-    "features": ["60 FPS", "Widescreen", "PGXP Grafik Düzeltme", "Modern Gamepad"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "PGXP Grafik Düzeltme",
+      "Modern Gamepad"
+    ],
     "description": "Sir Daniel Fortesque'ün macerası MediEvil'in PS1 sürümünün PC için native recompilasyon paketi.",
     "archiveUrl": "https://archive.org/details/medi-evil-recomp-v-0.2b",
     "downloadUrl": "https://archive.org/download/medi-evil-recomp-v-0.2b/",
@@ -553,7 +729,12 @@ window.RECOMP_GAMES = [
     "genre": "Action / Hack & Slash",
     "year": 2008,
     "size": "7.2 GB",
-    "features": ["60+ FPS Kilitsiz", "Klavye & Mouse", "4K Çözünürlük", "Tüm DLC"],
+    "features": [
+      "60+ FPS Kilitsiz",
+      "Klavye & Mouse",
+      "4K Çözünürlük",
+      "Tüm DLC"
+    ],
     "description": "Ryu Hayabusa'nın kanlı macerasının Xbox 360'tan PC'ye recompile edilmiş yüksek performanslı native paketi.",
     "archiveUrl": "https://archive.org/details/ng2recomp_v1.3.0",
     "downloadUrl": "https://archive.org/download/ng2recomp_v1.3.0/",
@@ -566,7 +747,12 @@ window.RECOMP_GAMES = [
     "genre": "Fighting",
     "year": 1999,
     "size": "28 MB",
-    "features": ["60 FPS", "Widescreen", "Netplay Desteği", "Klavye & Gamepad"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Netplay Desteği",
+      "Klavye & Gamepad"
+    ],
     "description": "Orijinal Super Smash Bros N64'ün native PC port paketi. Netplay ve modern kontrol desteğiyle hazır.",
     "archiveUrl": "https://archive.org/details/super-smash-bros-v-1.6-pc-port",
     "downloadUrl": "https://archive.org/download/super-smash-bros-v-1.6-pc-port/",
@@ -579,7 +765,12 @@ window.RECOMP_GAMES = [
     "genre": "FPS / Action",
     "year": 2007,
     "size": "6.8 GB",
-    "features": ["60 FPS", "Widescreen", "Klavye & Mouse", "Atmosferik Işık"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Klavye & Mouse",
+      "Atmosferik Işık"
+    ],
     "description": "Starbreeze Studios'un karanlık atmosferli FPS başyapıtı The Darkness'ın Xbox 360'tan PC'ye recomp paketi.",
     "archiveUrl": "https://archive.org/details/the-darkness-rec-omp-windows.-7z",
     "downloadUrl": "https://archive.org/download/the-darkness-rec-omp-windows.-7z/",
@@ -592,10 +783,267 @@ window.RECOMP_GAMES = [
     "genre": "Fighting",
     "year": 2007,
     "size": "4.3 GB",
-    "features": ["60 FPS", "Widescreen", "Gamepad Hazır", "Yüksek Çözünürlük"],
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Gamepad Hazır",
+      "Yüksek Çözünürlük"
+    ],
     "description": "DBZ'nin en sevilen dövüş oyunu Budokai Tenkaichi 3'ün PS2 sürümünden hazırlanan native PC port paketi.",
     "archiveUrl": "https://archive.org/details/dragon-ball-z-budokai-tenkaichi-3_20261011",
     "downloadUrl": "https://archive.org/download/dragon-ball-z-budokai-tenkaichi-3_20261011/",
     "cover": "https://archive.org/services/img/dragon-ball-z-budokai-tenkaichi-3_20261011"
+  },
+  {
+    "id": "burnout-3-takedown-xbox-recomp-repack-0-2-1",
+    "title": "Burnout 3: Takedown (Xbox Recomp)",
+    "platform": "Xbox",
+    "genre": "Racing / Action",
+    "year": 2004,
+    "size": "3.2 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen 16:9",
+      "Klavye & Gamepad",
+      "Gelişmiş Çözünürlük"
+    ],
+    "description": "Criterion Games'in efsanevi arcade yarış klasiği Burnout 3'ün Xbox sürümünden hazırlanan PC recomp paketi.",
+    "archiveUrl": "https://archive.org/details/burnout-3-takedown-xbox-recomp-repack-0.2.1",
+    "downloadUrl": "https://archive.org/download/burnout-3-takedown-xbox-recomp-repack-0.2.1/",
+    "cover": "https://archive.org/services/img/burnout-3-takedown-xbox-recomp-repack-0.2.1"
+  },
+  {
+    "id": "blast-corps-n64-pc-recomp",
+    "title": "Blast Corps (N64 Recomp)",
+    "platform": "Nintendo 64",
+    "genre": "Action / Puzzle",
+    "year": 1997,
+    "size": "45 MB",
+    "features": [
+      "60 FPS",
+      "Widescreen 16:9",
+      "Yüksek Çözünürlük",
+      "Modern Kontroller"
+    ],
+    "description": "Rare'in yıkım temalı klasiği Blast Corps'un N64Recomp ile derlenmiş native PC portu.",
+    "archiveUrl": "https://archive.org/details/blast-corps-n64-pc-recomp",
+    "downloadUrl": "https://archive.org/download/blast-corps-n64-pc-recomp/",
+    "cover": "https://archive.org/services/img/blast-corps-n64-pc-recomp"
+  },
+  {
+    "id": "sms-pc-port-v-2-1-0-windows-x-64",
+    "title": "Super Mario Sunshine (SMS PC Port)",
+    "platform": "GameCube",
+    "genre": "3D Platformer",
+    "year": 2002,
+    "size": "1.1 GB",
+    "features": [
+      "60 FPS Akıcı",
+      "Geniş Ekran 16:9 / 21:9",
+      "FLUDD Fare Kontrolü",
+      "QoL İyileştirmeleri"
+    ],
+    "description": "Super Mario Sunshine'ın native C++ motoruyla PC için hazırlanan v2.1 hazır portu.",
+    "archiveUrl": "https://archive.org/details/sms-pc-port-v-2.1.0-windows-x-64",
+    "downloadUrl": "https://archive.org/download/sms-pc-port-v-2.1.0-windows-x-64/",
+    "cover": "https://archive.org/services/img/sms-pc-port-v-2.1.0-windows-x-64"
+  },
+  {
+    "id": "spider-man-ps1-recomp",
+    "title": "Spider-Man (PS1 Recomp)",
+    "platform": "PlayStation 1",
+    "genre": "Action / Adventure",
+    "year": 2000,
+    "size": "480 MB",
+    "features": [
+      "PGXP Titreme Giderme",
+      "Widescreen 16:9",
+      "60 FPS",
+      "Modern Gamepad"
+    ],
+    "description": "Neversoft'un efsane PS1 Spider-Man oyununun PC için native recomp paketi.",
+    "archiveUrl": "https://archive.org/details/spider-man-ps1-recomp",
+    "downloadUrl": "https://archive.org/download/spider-man-ps1-recomp/",
+    "cover": "https://archive.org/services/img/spider-man-ps1-recomp"
+  },
+  {
+    "id": "spider-man-2-enter-electro-recomp",
+    "title": "Spider-Man 2: Enter Electro (PS1 Recomp)",
+    "platform": "PlayStation 1",
+    "genre": "Action / Adventure",
+    "year": 2001,
+    "size": "510 MB",
+    "features": [
+      "PGXP Düzeltme",
+      "Widescreen",
+      "60 FPS",
+      "Gamepad Desteği"
+    ],
+    "description": "Spider-Man 2 Enter Electro'nun PS1'den PC'ye native derlenmiş portu.",
+    "archiveUrl": "https://archive.org/details/spider-man-2-enter-electro-recomp",
+    "downloadUrl": "https://archive.org/download/spider-man-2-enter-electro-recomp/",
+    "cover": "https://archive.org/services/img/spider-man-2-enter-electro-recomp"
+  },
+  {
+    "id": "call-of-duty-3-recomp-windows-tar",
+    "title": "Call of Duty 3 (Xbox 360 Recomp)",
+    "platform": "Xbox 360",
+    "genre": "FPS / War",
+    "year": 2006,
+    "size": "5.8 GB",
+    "features": [
+      "60 FPS",
+      "Klavye & Mouse Desteği",
+      "Widescreen",
+      "Gelişmiş Kaplamalar"
+    ],
+    "description": "Treyarch'ın sadece konsollara çıkmış efsane Call of Duty 3 oyununun PC recomp paketi.",
+    "archiveUrl": "https://archive.org/details/call-of-duty-3-recomp-windows.tar",
+    "downloadUrl": "https://archive.org/download/call-of-duty-3-recomp-windows.tar/",
+    "cover": "https://archive.org/services/img/call-of-duty-3-recomp-windows.tar"
+  },
+  {
+    "id": "ridge-racer-6-xbox360-pc-recomp",
+    "title": "Ridge Racer 6 (Xbox 360 Recomp)",
+    "platform": "Xbox 360",
+    "genre": "Racing / Arcade",
+    "year": 2005,
+    "size": "4.2 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Gamepad Hazır",
+      "Hızlı Yükleme"
+    ],
+    "description": "Namco'nun Xbox 360 lansman oyunu Ridge Racer 6'nın PC için derlenmiş hazır paketi.",
+    "archiveUrl": "https://archive.org/details/ridge-racer-6-xbox360-pc-recomp",
+    "downloadUrl": "https://archive.org/download/ridge-racer-6-xbox360-pc-recomp/",
+    "cover": "https://archive.org/services/img/ridge-racer-6-xbox360-pc-recomp"
+  },
+  {
+    "id": "super-paper-mario-recomp",
+    "title": "Super Paper Mario (Wii / PC Recomp)",
+    "platform": "Wii",
+    "genre": "RPG / Platformer",
+    "year": 2007,
+    "size": "850 MB",
+    "features": [
+      "60 FPS",
+      "2D/3D Boyut Geçişi",
+      "Klavye-Mouse & Gamepad",
+      "Widescreen"
+    ],
+    "description": "Super Paper Mario'nun PC platformuna native derlenmiş hazır oynanabilir sürümü.",
+    "archiveUrl": "https://archive.org/details/super-paper-mario-recomp",
+    "downloadUrl": "https://archive.org/download/super-paper-mario-recomp/",
+    "cover": "https://archive.org/services/img/super-paper-mario-recomp"
+  },
+  {
+    "id": "eternal-darkness-recomp-linux-tar",
+    "title": "Eternal Darkness: Sanity's Requiem",
+    "platform": "GameCube",
+    "genre": "Survival Horror",
+    "year": 2002,
+    "size": "1.4 GB",
+    "features": [
+      "HD Doku Paketi Dahil",
+      "60 FPS",
+      "Widescreen",
+      "Akıl Sağlığı Efektleri"
+    ],
+    "description": "Silicon Knights'ın psikolojik korku klasiği Eternal Darkness'ın PC portu.",
+    "archiveUrl": "https://archive.org/details/eternal-darkness-recomp-linux.tar",
+    "downloadUrl": "https://archive.org/download/eternal-darkness-recomp-linux.tar/",
+    "cover": "https://archive.org/services/img/eternal-darkness-recomp-linux.tar"
+  },
+  {
+    "id": "the-simpsons-game-recompiled-vplay",
+    "title": "The Simpsons Game (Recompiled)",
+    "platform": "Xbox 360",
+    "genre": "Action / Adventure",
+    "year": 2007,
+    "size": "5.4 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Gamepad Hazır",
+      "HD Kaplamalar"
+    ],
+    "description": "The Simpsons Game'in konsol sürümünden PC'ye derlenmiş hazır portu.",
+    "archiveUrl": "https://archive.org/details/the-simpsons-game-recompiled_VPLAY",
+    "downloadUrl": "https://archive.org/download/the-simpsons-game-recompiled_VPLAY/",
+    "cover": "https://archive.org/services/img/the-simpsons-game-recompiled_VPLAY"
+  },
+  {
+    "id": "mario-strikers-recomp",
+    "title": "Super Mario Strikers (GC Recomp)",
+    "platform": "GameCube",
+    "genre": "Sports / Football",
+    "year": 2005,
+    "size": "750 MB",
+    "features": [
+      "60 FPS",
+      "Widescreen 16:9",
+      "Çok Oyunculu Destek",
+      "Gamepad Hazır"
+    ],
+    "description": "Mario Smash Football / Super Mario Strikers'ın GameCube native PC portu.",
+    "archiveUrl": "https://archive.org/details/mario-strikers-recomp",
+    "downloadUrl": "https://archive.org/download/mario-strikers-recomp/",
+    "cover": "https://archive.org/services/img/mario-strikers-recomp"
+  },
+  {
+    "id": "mother-3-recomp-windows",
+    "title": "Mother 3 (GBA / PC Recomp)",
+    "platform": "Game Boy",
+    "genre": "RPG",
+    "year": 2006,
+    "size": "65 MB",
+    "features": [
+      "İngilizce Yama Dahil",
+      "Widescreen",
+      "Yüksek Kalite Ses",
+      "Gamepad"
+    ],
+    "description": "Cult RPG klasiği Mother 3'ün PC için hazırlanmış native C portu.",
+    "archiveUrl": "https://archive.org/details/mother-3-recomp-windows",
+    "downloadUrl": "https://archive.org/download/mother-3-recomp-windows/",
+    "cover": "https://archive.org/services/img/mother-3-recomp-windows"
+  },
+  {
+    "id": "condemned-2-bloodshot-recomp-tn",
+    "title": "Condemned 2: Bloodshot (Xbox 360 Recomp)",
+    "platform": "Xbox 360",
+    "genre": "Survival Horror / FPS",
+    "year": 2008,
+    "size": "6.1 GB",
+    "features": [
+      "60 FPS",
+      "Klavye & Mouse",
+      "Gelişmiş Aydınlatma",
+      "Widescreen"
+    ],
+    "description": "Monolith Productions'ın psikolojik korku oyunu Condemned 2'nin PC recomp paketi.",
+    "archiveUrl": "https://archive.org/details/condemned-2-bloodshot-recomp-tn",
+    "downloadUrl": "https://archive.org/download/condemned-2-bloodshot-recomp-tn/",
+    "cover": "https://archive.org/services/img/condemned-2-bloodshot-recomp-tn"
+  },
+  {
+    "id": "black-2006-recomp-archive--7z",
+    "title": "BLACK (Xbox / PS2 Recomp)",
+    "platform": "Xbox",
+    "genre": "FPS / Action",
+    "year": 2006,
+    "size": "2.6 GB",
+    "features": [
+      "60 FPS",
+      "Klavye-Fare Tam Destek",
+      "Yüksek Çözünürlük Yıkım",
+      "Widescreen"
+    ],
+    "description": "Criterion Games'in yıkım dolu efsanevi FPS klasiği BLACK'in PC native recomp sürümü.",
+    "archiveUrl": "https://archive.org/details/black-2006-recomp-archive.-7z",
+    "downloadUrl": "https://archive.org/download/black-2006-recomp-archive.-7z/",
+    "cover": "https://archive.org/services/img/black-2006-recomp-archive.-7z"
   }
 ];
