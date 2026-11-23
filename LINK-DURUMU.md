@@ -51,7 +51,7 @@
 | 44 | Super Smash Bros N64 (PC Port v1.6) | Nintendo 64 | ✅ | [İndir](https://archive.org/download/super-smash-bros-v-1.6-pc-port/) | [Detay](https://archive.org/details/super-smash-bros-v-1.6-pc-port) |  |
 | 45 | The Darkness Recomp (Xbox 360) | Xbox 360 | ✅ | [İndir](https://archive.org/download/the-darkness-rec-omp-windows.-7z/) | [Detay](https://archive.org/details/the-darkness-rec-omp-windows.-7z) |  |
 | 46 | Dragon Ball Z: Budokai Tenkaichi 3 (PC Port) | PlayStation 2 | ✅ | [İndir](https://archive.org/download/dragon-ball-z-budokai-tenkaichi-3_20261011/) | [Detay](https://archive.org/details/dragon-ball-z-budokai-tenkaichi-3_20261011) |  |
-| 47 | Burnout 3: Takedown (Xbox Recomp) | Xbox | ✅ | [İndir](https://archive.org/download/burnout-3-takedown-xbox-recomp-repack-0.2.1/) | [Detay](https://archive.org/details/burnout-3-takedown-xbox-recomp-repack-0.2.1) |  |
+| 47 | Burnout 3: Takedown (Xbox Recomp) | Xbox | ✅ | [İndir](https://archive.org/download/burnout-3-takedown-takedawn/) | [Detay](https://archive.org/details/burnout-3-takedown-takedawn) |  |
 | 48 | Blast Corps (N64 Recomp) | Nintendo 64 | ✅ | [İndir](https://archive.org/download/blast-corps-n64-pc-recomp/) | [Detay](https://archive.org/details/blast-corps-n64-pc-recomp) |  |
 | 49 | Super Mario Sunshine (SMS PC Port) | GameCube | ✅ | [İndir](https://archive.org/download/sms-pc-port-v-2.1.0-windows-x-64/) | [Detay](https://archive.org/details/sms-pc-port-v-2.1.0-windows-x-64) |  |
 | 50 | Spider-Man (PS1 Recomp) | PlayStation 1 | ✅ | [İndir](https://archive.org/download/spider-man-ps1-recomp/) | [Detay](https://archive.org/details/spider-man-ps1-recomp) |  |
@@ -60,11 +60,23 @@
 | 53 | Ridge Racer 6 (Xbox 360 Recomp) | Xbox 360 | ✅ | [İndir](https://archive.org/download/ridge-racer-6-xbox360-pc-recomp/) | [Detay](https://archive.org/details/ridge-racer-6-xbox360-pc-recomp) |  |
 | 54 | Super Paper Mario (Wii / PC Recomp) | Wii | ✅ | [İndir](https://archive.org/download/super-paper-mario-recomp/) | [Detay](https://archive.org/details/super-paper-mario-recomp) |  |
 | 55 | Eternal Darkness: Sanity's Requiem | GameCube | ✅ | [İndir](https://archive.org/download/eternal-darkness-recomp-linux.tar/) | [Detay](https://archive.org/details/eternal-darkness-recomp-linux.tar) |  |
-| 56 | The Simpsons Game (Recompiled) | Xbox 360 | ✅ | [İndir](https://archive.org/download/the-simpsons-game-recompiled_VPLAY/) | [Detay](https://archive.org/details/the-simpsons-game-recompiled_VPLAY) |  |
+| 56 | The Simpsons Game (Recompiled) | Xbox 360 | ✅ | [İndir](https://archive.org/download/the-simpsons-game-recompiled/) | [Detay](https://archive.org/details/the-simpsons-game-recompiled) |  |
 | 57 | Super Mario Strikers (GC Recomp) | GameCube | ✅ | [İndir](https://archive.org/download/mario-strikers-recomp/) | [Detay](https://archive.org/details/mario-strikers-recomp) |  |
 | 58 | Mother 3 (GBA / PC Recomp) | Game Boy | ✅ | [İndir](https://archive.org/download/mother-3-recomp-windows/) | [Detay](https://archive.org/details/mother-3-recomp-windows) |  |
 | 59 | Condemned 2: Bloodshot (Xbox 360 Recomp) | Xbox 360 | ✅ | [İndir](https://archive.org/download/condemned-2-bloodshot-recomp-tn/) | [Detay](https://archive.org/details/condemned-2-bloodshot-recomp-tn) |  |
 | 60 | BLACK (Xbox / PS2 Recomp) | Xbox | ✅ | [İndir](https://archive.org/download/black-2006-recomp-archive.-7z/) | [Detay](https://archive.org/details/black-2006-recomp-archive.-7z) |  |
+| 61 | Shadow the Hedgehog (ShadowRecomp v1.0.1) | GameCube | ✅ | [İndir](https://archive.org/download/Shadow-the-Hedgehog-l-ShadowRecomp-l-V1-0-11/) | [Detay](https://archive.org/details/Shadow-the-Hedgehog-l-ShadowRecomp-l-V1-0-11) |  |
+| 62 | Earthworm Jim HD (PC Port) | Xbox 360 | ✅ | [İndir](https://archive.org/download/earthworm-jim-hd-recomp/) | [Detay](https://archive.org/details/earthworm-jim-hd-recomp) |  |
+| 63 | 3D Dot Game Heroes (Recomp) | PlayStation 3 | ✅ | [İndir](https://archive.org/download/3-d-dot-heroes.tar/) | [Detay](https://archive.org/details/3-d-dot-heroes.tar) |  |
+| 64 | Resident Evil: Code Veronica X (PC Port) | PlayStation 2 | ✅ | [İndir](https://archive.org/download/resident-evil-code-veronica-x-pc-port_202611/) | [Detay](https://archive.org/details/resident-evil-code-veronica-x-pc-port_202611) |  |
+| 65 | Metroid Prime 2: Echoes (PC Port) | GameCube | ✅ | [İndir](https://archive.org/download/prime2pc/) | [Detay](https://archive.org/details/prime2pc) |  |
+| 66 | Star Wars Rogue Squadron II: Rogue Leader | GameCube | ✅ | [İndir](https://archive.org/download/star-wars-rogue-squadron-ii-rogue-leader.tar/) | [Detay](https://archive.org/details/star-wars-rogue-squadron-ii-rogue-leader.tar) |  |
+| 67 | Shinobi (PS2 / PC Port) | PlayStation 2 | ✅ | [İndir](https://archive.org/download/shinobi-pc-port.-7z/) | [Detay](https://archive.org/details/shinobi-pc-port.-7z) |  |
+| 68 | Parasite Eve II (PS1 / PC Port) | PlayStation 1 | ✅ | [İndir](https://archive.org/download/parasite-eve-2-pc/) | [Detay](https://archive.org/details/parasite-eve-2-pc) |  |
+| 69 | Gears of War 3 (Xbox 360 Recomp PC Port) | Xbox 360 | ✅ | [İndir](https://archive.org/download/Gears-Of-War-3-PC-Port/) | [Detay](https://archive.org/details/Gears-Of-War-3-PC-Port) |  |
+| 70 | Batman Begins (Xbox PC Port) | Xbox | ✅ | [İndir](https://archive.org/download/batman-begins-xbox-pc-port/) | [Detay](https://archive.org/details/batman-begins-xbox-pc-port) |  |
+| 71 | Super Mario World (PC Native Port) | SNES | ✅ | [İndir](https://archive.org/download/super-mario-world-pc/) | [Detay](https://archive.org/details/super-mario-world-pc) |  |
+| 72 | The Simpsons Arcade Game (Recomp) | PC Native | ✅ | [İndir](https://archive.org/download/simpsons-android/) | [Detay](https://archive.org/details/simpsons-android) |  |
 
 ## Durum Açıklamaları
 - ✅ = Çalışıyor (HTTP 200)

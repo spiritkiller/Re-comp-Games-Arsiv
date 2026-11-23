@@ -1,4 +1,4 @@
-// Lordumelkor Game's Archive - Recomp Games Database (60 Ready-to-Go Recomp Games - All Archive.org Direct Links)
+// Lordumelkor Game's Archive - Recomp Games Database (72 Ready-to-Go Recomp Games - All Archive.org Direct Links)
 window.RECOMP_GAMES = [
   {
     "id": "king-kong-recomp",
@@ -795,7 +795,7 @@ window.RECOMP_GAMES = [
     "cover": "https://archive.org/services/img/dragon-ball-z-budokai-tenkaichi-3_20261011"
   },
   {
-    "id": "burnout-3-takedown-xbox-recomp-repack-0-2-1",
+    "id": "burnout-3-takedown-takedawn",
     "title": "Burnout 3: Takedown (Xbox Recomp)",
     "platform": "Xbox",
     "genre": "Racing / Action",
@@ -808,9 +808,9 @@ window.RECOMP_GAMES = [
       "Gelişmiş Çözünürlük"
     ],
     "description": "Criterion Games'in efsanevi arcade yarış klasiği Burnout 3'ün Xbox sürümünden hazırlanan PC recomp paketi.",
-    "archiveUrl": "https://archive.org/details/burnout-3-takedown-xbox-recomp-repack-0.2.1",
-    "downloadUrl": "https://archive.org/download/burnout-3-takedown-xbox-recomp-repack-0.2.1/",
-    "cover": "https://archive.org/services/img/burnout-3-takedown-xbox-recomp-repack-0.2.1"
+    "archiveUrl": "https://archive.org/details/burnout-3-takedown-takedawn",
+    "downloadUrl": "https://archive.org/download/burnout-3-takedown-takedawn/",
+    "cover": "https://archive.org/services/img/burnout-3-takedown-takedawn"
   },
   {
     "id": "blast-corps-n64-pc-recomp",
@@ -957,7 +957,7 @@ window.RECOMP_GAMES = [
     "cover": "https://archive.org/services/img/eternal-darkness-recomp-linux.tar"
   },
   {
-    "id": "the-simpsons-game-recompiled-vplay",
+    "id": "the-simpsons-game-recompiled",
     "title": "The Simpsons Game (Recompiled)",
     "platform": "Xbox 360",
     "genre": "Action / Adventure",
@@ -970,9 +970,9 @@ window.RECOMP_GAMES = [
       "HD Kaplamalar"
     ],
     "description": "The Simpsons Game'in konsol sürümünden PC'ye derlenmiş hazır portu.",
-    "archiveUrl": "https://archive.org/details/the-simpsons-game-recompiled_VPLAY",
-    "downloadUrl": "https://archive.org/download/the-simpsons-game-recompiled_VPLAY/",
-    "cover": "https://archive.org/services/img/the-simpsons-game-recompiled_VPLAY"
+    "archiveUrl": "https://archive.org/details/the-simpsons-game-recompiled",
+    "downloadUrl": "https://archive.org/download/the-simpsons-game-recompiled/",
+    "cover": "https://archive.org/services/img/the-simpsons-game-recompiled"
   },
   {
     "id": "mario-strikers-recomp",
@@ -1045,5 +1045,221 @@ window.RECOMP_GAMES = [
     "archiveUrl": "https://archive.org/details/black-2006-recomp-archive.-7z",
     "downloadUrl": "https://archive.org/download/black-2006-recomp-archive.-7z/",
     "cover": "https://archive.org/services/img/black-2006-recomp-archive.-7z"
+  },
+  {
+    "id": "shadow-the-hedgehog-recomp",
+    "title": "Shadow the Hedgehog (ShadowRecomp v1.0.1)",
+    "platform": "GameCube",
+    "genre": "Action / Platformer",
+    "year": 2005,
+    "size": "1.3 GB",
+    "features": [
+      "60 FPS",
+      "Native Widescreen",
+      "Gelişmiş Kamera Kontrolü",
+      "Modern Gamepad"
+    ],
+    "description": "Sega klasiği Shadow the Hedgehog'un ShadowRecomp projesiyle PC için hazırlanmış native port paketi.",
+    "archiveUrl": "https://archive.org/details/Shadow-the-Hedgehog-l-ShadowRecomp-l-V1-0-11",
+    "downloadUrl": "https://archive.org/download/Shadow-the-Hedgehog-l-ShadowRecomp-l-V1-0-11/",
+    "cover": "https://archive.org/services/img/Shadow-the-Hedgehog-l-ShadowRecomp-l-V1-0-11"
+  },
+  {
+    "id": "earthworm-jim-hd-recomp",
+    "title": "Earthworm Jim HD (PC Port)",
+    "platform": "Xbox 360",
+    "genre": "Platformer / Action",
+    "year": 2010,
+    "size": "450 MB",
+    "features": [
+      "1080p / 4K Native",
+      "60 FPS Akıcı",
+      "Yenilenmiş HD Grafikler",
+      "Gamepad Desteği"
+    ],
+    "description": "XBLA için çıkartılan Earthworm Jim HD'nin PC için recompile edilmiş hazır paketi.",
+    "archiveUrl": "https://archive.org/details/earthworm-jim-hd-recomp",
+    "downloadUrl": "https://archive.org/download/earthworm-jim-hd-recomp/",
+    "cover": "https://archive.org/services/img/earthworm-jim-hd-recomp"
+  },
+  {
+    "id": "3d-dot-game-heroes-recomp",
+    "title": "3D Dot Game Heroes (Recomp)",
+    "platform": "PlayStation 3",
+    "genre": "Action / Adventure / RPG",
+    "year": 2009,
+    "size": "1.7 GB",
+    "features": [
+      "60 FPS",
+      "Voxel Grafikler",
+      "Widescreen",
+      "Gamepad Hazır"
+    ],
+    "description": "FromSoftware ve Silicon Studio'nun retro Zelda tarzı voxel başyapıtının PC recomp paketi.",
+    "archiveUrl": "https://archive.org/details/3-d-dot-heroes.tar",
+    "downloadUrl": "https://archive.org/download/3-d-dot-heroes.tar/",
+    "cover": "https://archive.org/services/img/3-d-dot-heroes.tar"
+  },
+  {
+    "id": "resident-evil-code-veronica-x-pc-port",
+    "title": "Resident Evil: Code Veronica X (PC Port)",
+    "platform": "PlayStation 2",
+    "genre": "Survival Horror",
+    "year": 2001,
+    "size": "2.1 GB",
+    "features": [
+      "Widescreen 16:9",
+      "Modern Kontroller",
+      "60 FPS",
+      "Hızlı Yükleme"
+    ],
+    "description": "Capcom korku klasiği Code Veronica X'in PC platformu için hazırlanmış bağımsız hazır portu.",
+    "archiveUrl": "https://archive.org/details/resident-evil-code-veronica-x-pc-port_202611",
+    "downloadUrl": "https://archive.org/download/resident-evil-code-veronica-x-pc-port_202611/",
+    "cover": "https://archive.org/services/img/resident-evil-code-veronica-x-pc-port_202611"
+  },
+  {
+    "id": "metroid-prime-2-echoes-pc-port",
+    "title": "Metroid Prime 2: Echoes (PC Port)",
+    "platform": "GameCube",
+    "genre": "FPS / Adventure",
+    "year": 2004,
+    "size": "1.4 GB",
+    "features": [
+      "Mouse & Klavye Desteği",
+      "60 FPS",
+      "Widescreen 16:9 / 21:9",
+      "Doku Geliştirmeleri"
+    ],
+    "description": "Samus Aran'ın Aether gezegenindeki macerası Metroid Prime 2'nin fare nişan destekli native PC portu.",
+    "archiveUrl": "https://archive.org/details/prime2pc",
+    "downloadUrl": "https://archive.org/download/prime2pc/",
+    "cover": "https://archive.org/services/img/prime2pc"
+  },
+  {
+    "id": "star-wars-rogue-leader-pc-port",
+    "title": "Star Wars Rogue Squadron II: Rogue Leader",
+    "platform": "GameCube",
+    "genre": "Space Combat / Flight",
+    "year": 2001,
+    "size": "1.8 GB",
+    "features": [
+      "60 FPS",
+      "Native Çözünürlük",
+      "Modern Joystick & Gamepad",
+      "Geniş Ekran"
+    ],
+    "description": "Factor 5'in efsanevi uzay simülasyon klasiği Rogue Leader'ın Linux/Windows hazır portu.",
+    "archiveUrl": "https://archive.org/details/star-wars-rogue-squadron-ii-rogue-leader.tar",
+    "downloadUrl": "https://archive.org/download/star-wars-rogue-squadron-ii-rogue-leader.tar/",
+    "cover": "https://archive.org/services/img/star-wars-rogue-squadron-ii-rogue-leader.tar"
+  },
+  {
+    "id": "shinobi-ps2-pc-port",
+    "title": "Shinobi (PS2 / PC Port)",
+    "platform": "PlayStation 2",
+    "genre": "Action / Hack & Slash",
+    "year": 2002,
+    "size": "1.9 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Sıfır Giriş Gecikmesi",
+      "Modern Kontrol"
+    ],
+    "description": "Sega'nın zorluğuyla ünlü ninja aksiyon oyunu Shinobi'nin PS2 motorundan PC'ye hazır native paketi.",
+    "archiveUrl": "https://archive.org/details/shinobi-pc-port.-7z",
+    "downloadUrl": "https://archive.org/download/shinobi-pc-port.-7z/",
+    "cover": "https://archive.org/services/img/shinobi-pc-port.-7z"
+  },
+  {
+    "id": "parasite-eve-2-pc-port",
+    "title": "Parasite Eve II (PS1 / PC Port)",
+    "platform": "PlayStation 1",
+    "genre": "Action RPG / Survival Horror",
+    "year": 1999,
+    "size": "780 MB",
+    "features": [
+      "PGXP Titreme Önleme",
+      "Widescreen",
+      "Hızlı Kayıt",
+      "Modern Gamepad"
+    ],
+    "description": "Squaresoft'un sinematik RPG başyapıtı Parasite Eve 2'nin PC native port paketi.",
+    "archiveUrl": "https://archive.org/details/parasite-eve-2-pc",
+    "downloadUrl": "https://archive.org/download/parasite-eve-2-pc/",
+    "cover": "https://archive.org/services/img/parasite-eve-2-pc"
+  },
+  {
+    "id": "gears-of-war-3-recomp",
+    "title": "Gears of War 3 (Xbox 360 Recomp PC Port)",
+    "platform": "Xbox 360",
+    "genre": "TPS / Action",
+    "year": 2011,
+    "size": "7.9 GB",
+    "features": [
+      "60 FPS Kilitsiz",
+      "Klavye-Fare Tam Destek",
+      "Widescreen 16:9 / 21:9",
+      "Tüm Güncellemeler"
+    ],
+    "description": "Epic Games'in konsola özel kalan Gears of War 3 üçlemesinin son halkasının PC recomp hazır paketi.",
+    "archiveUrl": "https://archive.org/details/Gears-Of-War-3-PC-Port",
+    "downloadUrl": "https://archive.org/download/Gears-Of-War-3-PC-Port/",
+    "cover": "https://archive.org/services/img/Gears-Of-War-3-PC-Port"
+  },
+  {
+    "id": "batman-begins-xbox-pc-port",
+    "title": "Batman Begins (Xbox PC Port)",
+    "platform": "Xbox",
+    "genre": "Action / Stealth",
+    "year": 2005,
+    "size": "2.8 GB",
+    "features": [
+      "60 FPS",
+      "Korku Mekaniği",
+      "Widescreen",
+      "Gamepad Desteği"
+    ],
+    "description": "Christopher Nolan filminin orijinal Xbox sürümünden derlenmiş Batman Begins PC hazır paketi.",
+    "archiveUrl": "https://archive.org/details/batman-begins-xbox-pc-port",
+    "downloadUrl": "https://archive.org/download/batman-begins-xbox-pc-port/",
+    "cover": "https://archive.org/services/img/batman-begins-xbox-pc-port"
+  },
+  {
+    "id": "super-mario-world-pc-port",
+    "title": "Super Mario World (PC Native Port)",
+    "platform": "SNES",
+    "genre": "2D Platformer",
+    "year": 1990,
+    "size": "30 MB",
+    "features": [
+      "Widescreen 16:9",
+      "60 FPS",
+      "Özel Seviye & Mod Desteği",
+      "Sıfır Gecikme"
+    ],
+    "description": "Tersine mühendislikle C diline aktarılmış efsane Super Mario World'ün geniş ekranlı PC native portu.",
+    "archiveUrl": "https://archive.org/details/super-mario-world-pc",
+    "downloadUrl": "https://archive.org/download/super-mario-world-pc/",
+    "cover": "https://archive.org/services/img/super-mario-world-pc"
+  },
+  {
+    "id": "the-simpsons-arcade-recomp",
+    "title": "The Simpsons Arcade Game (Recomp)",
+    "platform": "PC Native",
+    "genre": "Beat 'em up / Arcade",
+    "year": 1991,
+    "size": "95 MB",
+    "features": [
+      "4 Kişilik Kooperatif",
+      "Widescreen",
+      "Modern Gamepad",
+      "Arcade Sesler"
+    ],
+    "description": "Konami'nin efsanevi 4 kişilik The Simpsons Arcade oyununun modern sistemlere uyarlanmış native recomp sürümü.",
+    "archiveUrl": "https://archive.org/details/simpsons-android",
+    "downloadUrl": "https://archive.org/download/simpsons-android/",
+    "cover": "https://archive.org/services/img/simpsons-android"
   }
 ];
