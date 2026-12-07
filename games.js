@@ -1,4 +1,4 @@
-// Lordumelkor Game's Archive - Recomp Games Database (72 Ready-to-Go Recomp Games - All Archive.org Direct Links)
+// Lordumelkor Game's Archive - Recomp Games Database (82 Ready-to-Go Recomp Games - All Archive.org Direct Links)
 window.RECOMP_GAMES = [
   {
     "id": "king-kong-recomp",
@@ -1261,5 +1261,185 @@ window.RECOMP_GAMES = [
     "archiveUrl": "https://archive.org/details/simpsons-android",
     "downloadUrl": "https://archive.org/download/simpsons-android/",
     "cover": "https://archive.org/services/img/simpsons-android"
+  },
+  {
+    "id": "def-jam-fight-for-ny-recomp",
+    "title": "Def Jam: Fight for NY (PC Port)",
+    "platform": "PlayStation 2",
+    "genre": "Fighting / Action",
+    "year": 2004,
+    "size": "2.9 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen 16:9",
+      "Gamepad Hazır",
+      "HD Dokular"
+    ],
+    "description": "Efsanevi sokak dövüşü oyunu Def Jam: Fight for NY'ın PC için hazırlanmış Ultimate Edition portu.",
+    "archiveUrl": "https://archive.org/details/def-jam-fight-for-ny-port",
+    "downloadUrl": "https://archive.org/download/def-jam-fight-for-ny-port/",
+    "cover": "https://archive.org/services/img/def-jam-fight-for-ny-port"
+  },
+  {
+    "id": "gta-liberty-city-stories-recomp",
+    "title": "GTA: Liberty City Stories (Recomp)",
+    "platform": "PlayStation 2",
+    "genre": "Action / Open World",
+    "year": 2005,
+    "size": "1.8 GB",
+    "features": [
+      "60 FPS",
+      "Klavye & Mouse",
+      "Widescreen",
+      "Gelişmiş Çizim Mesafesi"
+    ],
+    "description": "Liberty City Stories'in native PC recompilasyon paketi. Modern kontroller ve yüksek FPS destekli.",
+    "archiveUrl": "https://archive.org/details/gta-liberty-city-stories_recomp",
+    "downloadUrl": "https://archive.org/download/gta-liberty-city-stories_recomp/",
+    "cover": "https://archive.org/services/img/gta-liberty-city-stories_recomp"
+  },
+  {
+    "id": "red-dead-revolver-recomp",
+    "title": "Red Dead Revolver (Xbox Recomp)",
+    "platform": "Xbox",
+    "genre": "TPS / Western",
+    "year": 2004,
+    "size": "2.4 GB",
+    "features": [
+      "60 FPS",
+      "Fare ile Nişan Alma",
+      "Widescreen",
+      "HD Çözünürlük"
+    ],
+    "description": "Rockstar'ın efsanevi Red Dead serisinin ilk oyunu Red Dead Revolver'ın PC recomp sürümü.",
+    "archiveUrl": "https://archive.org/details/rdr-xberecomp-v-2.tar",
+    "downloadUrl": "https://archive.org/download/rdr-xberecomp-v-2.tar/",
+    "cover": "https://archive.org/services/img/rdr-xberecomp-v-2.tar"
+  },
+  {
+    "id": "007-nightfire-recomp",
+    "title": "James Bond 007: Nightfire (Recomp)",
+    "platform": "Xbox",
+    "genre": "FPS / Action",
+    "year": 2002,
+    "size": "2.1 GB",
+    "features": [
+      "60 FPS",
+      "Klavye & Mouse",
+      "Widescreen 16:9",
+      "Modern Kontroller"
+    ],
+    "description": "Nightfire'ın konsol sürümünün (PC'ye çıkmayan gerçek sürüm) native PC recomp paketi.",
+    "archiveUrl": "https://archive.org/details/007-nightfire_202612",
+    "downloadUrl": "https://archive.org/download/007-nightfire_202612/",
+    "cover": "https://archive.org/services/img/007-nightfire_202612"
+  },
+  {
+    "id": "007-from-russia-with-love-recomp",
+    "title": "007: From Russia With Love (Recomp)",
+    "platform": "Xbox",
+    "genre": "TPS / Action",
+    "year": 2005,
+    "size": "2.3 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Gamepad & Fare Desteği",
+      "HD Çözünürlük"
+    ],
+    "description": "Sean Connery seslendirmeli klasik Bond oyunu From Russia With Love'ın PC portu.",
+    "archiveUrl": "https://archive.org/details/007-from-russia-with-love_202612",
+    "downloadUrl": "https://archive.org/download/007-from-russia-with-love_202612/",
+    "cover": "https://archive.org/services/img/007-from-russia-with-love_202612"
+  },
+  {
+    "id": "far-cry-instincts-predator-recomp",
+    "title": "Far Cry Instincts Predator (Xbox 360 Recomp)",
+    "platform": "Xbox 360",
+    "genre": "FPS / Action",
+    "year": 2006,
+    "size": "5.1 GB",
+    "features": [
+      "60+ FPS",
+      "Klavye & Mouse",
+      "Widescreen",
+      "Gelişmiş Su & Işık"
+    ],
+    "description": "Xbox 360'a özel kalan Far Cry Instincts Predator'ın PC için recompile edilmiş paketi.",
+    "archiveUrl": "https://archive.org/details/far-cry-insticts-predator-recomp.tar",
+    "downloadUrl": "https://archive.org/download/far-cry-insticts-predator-recomp.tar/",
+    "cover": "https://archive.org/services/img/far-cry-insticts-predator-recomp.tar"
+  },
+  {
+    "id": "parappa-the-rapper-recomp",
+    "title": "PaRappa the Rapper (Recomp v0.1.1)",
+    "platform": "PlayStation 1",
+    "genre": "Rhythm / Music",
+    "year": 1996,
+    "size": "320 MB",
+    "features": [
+      "Sıfır Ses Gecikmesi",
+      "Widescreen",
+      "60 FPS",
+      "Modern Kontroller"
+    ],
+    "description": "PS1 ritim klasiği PaRappa the Rapper'ın giriş gecikmesiz native PC portu.",
+    "archiveUrl": "https://archive.org/details/prtr-v0.1.1-windows-x64",
+    "downloadUrl": "https://archive.org/download/prtr-v0.1.1-windows-x64/",
+    "cover": "https://archive.org/services/img/prtr-v0.1.1-windows-x64"
+  },
+  {
+    "id": "kirbys-epic-yarn-recomp",
+    "title": "Kirby's Epic Yarn (Wii Recomp)",
+    "platform": "Wii",
+    "genre": "Platformer",
+    "year": 2010,
+    "size": "2.6 GB",
+    "features": [
+      "60 FPS",
+      "HD Çözünürlük",
+      "Widescreen",
+      "Gamepad Hazır"
+    ],
+    "description": "Kirby'nin iplik dünyasındaki masalsı macerasının Wii'den PC'ye native recomp paketi.",
+    "archiveUrl": "https://archive.org/details/kirbys-epic-yarn-recomp",
+    "downloadUrl": "https://archive.org/download/kirbys-epic-yarn-recomp/",
+    "cover": "https://archive.org/services/img/kirbys-epic-yarn-recomp"
+  },
+  {
+    "id": "rogue-squadron-64-recomp",
+    "title": "Star Wars: Rogue Squadron 64 (Recomp)",
+    "platform": "Nintendo 64",
+    "genre": "Space Combat / Flight",
+    "year": 1998,
+    "size": "48 MB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Yüksek Çözünürlük",
+      "Modern Joystick & Gamepad"
+    ],
+    "description": "Factor 5'in N64 klasiği Rogue Squadron'ın N64Recomp tabanlı modern PC sürümü.",
+    "archiveUrl": "https://archive.org/details/rogue-squadron-64-recomp.tar",
+    "downloadUrl": "https://archive.org/download/rogue-squadron-64-recomp.tar/",
+    "cover": "https://archive.org/services/img/rogue-squadron-64-recomp.tar"
+  },
+  {
+    "id": "indiana-jones-emperors-tomb-recomp",
+    "title": "Indiana Jones and the Emperor's Tomb (Xbox Port)",
+    "platform": "Xbox",
+    "genre": "Action / Adventure",
+    "year": 2003,
+    "size": "2.2 GB",
+    "features": [
+      "60 FPS",
+      "Widescreen",
+      "Modern Gamepad",
+      "Sorunsuz Çalışma"
+    ],
+    "description": "Indiana Jones klasiğinin orijinal Xbox sürümünden modern PC'ler için hazırlanmış portu.",
+    "archiveUrl": "https://archive.org/details/indiana-jones-and-the-emperors-tomb-xbox-pc-port_202612",
+    "downloadUrl": "https://archive.org/download/indiana-jones-and-the-emperors-tomb-xbox-pc-port_202612/",
+    "cover": "https://archive.org/services/img/indiana-jones-and-the-emperors-tomb-xbox-pc-port_202612"
   }
 ];
